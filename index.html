@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>API Caching Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>🚀 API Data Caching Demo</h1>
+  <p>Demonstrating API usage with localStorage caching</p>
+</header>
+
+<div id="offlineIndicator">📵 Offline – Showing cached data</div>
+
+<main class="grid">
+
+  <section class="card">
+    <h2>🟡 Pokémon Search</h2>
+    <input id="pokemonInput" placeholder="e.g. pikachu">
+    <button onclick="searchPokemon()">Search</button>
+    <div id="pokemonOutput"></div>
+  </section>
+
+  <section class="card highlight">
+    <h2>💬 Motivational Quote</h2>
+    <button onclick="getQuote()">Get Quote</button>
+    <div id="quoteOutput"></div>
+  </section>
+
+  <section class="card">
+    <h2>🌍 Country Info</h2>
+    <input id="countryInput" placeholder="e.g. Malaysia">
+    <button onclick="searchCountry()">Search</button>
+    <div id="countryOutput"></div>
+  </section>
+
+</main>
+
+<footer>
+  <div id="cacheStats" class="cache-stats">
+    <div class="stat-item">
+      <span class="stat-label">Pokémon Cache:</span>
+      <span id="pokemonCacheStat">0 items</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-label">Country Cache:</span>
+      <span id="countryCacheStat">0 items</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-label">Quote Cache:</span>
+      <span id="quoteCacheStat">Not cached</span>
+    </div>
+  </div>
+  <p>LocalStorage Caching • Offline Support • Error Handling</p>
+  <button id="clearCacheBtn" class="clear-cache-btn">Clear All Caches</button>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
